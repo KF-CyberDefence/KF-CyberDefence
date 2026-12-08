@@ -38,12 +38,14 @@ I'm building a hands-on cybersecurity portfolio focused on:
 - Python-Based Security Automation
 
 
+
 <!-- CYBERSECURITY SNAKE -->
 <div align="center">
   <img src="./cyber-snake.svg"
        alt="Cybersecurity Snake eating VAPT, Nmap, Burp, OWASP and other security terms"
        width="100%" />
 </div>
+
 
 ### 🎯 Current Focus
 
